@@ -1,0 +1,9 @@
+@inproceedings{matrir2026,
+author = {Mahnoor Fatima Saad and Sagnik Majumder and Kristen Grauman and Ziad Al-Halah},
+title = {{Materialistic RIR: Material Conditioned Realistic RIR Generation}},
+year = {2026},
+booktitle = {IEEE/CVF Conference on Computer Vision and Pattern Recognition Findings (CVPR Findings)},
+month = {Jun.},
+doi = {},
+arxivId = {2604.21119},
+}
