@@ -4,35 +4,41 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>🌙 Mahnoor Fatima Saad</title>
-  <link rel="stylesheet" href="style.css" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <script src="/theme.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400..700&display=swap" rel="stylesheet">
-
+  <link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@700&family=Alegreya+Sans:wght@400;500;700&family=Noto+Nastaliq+Urdu:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css" />
 </head>
 <body>
   <div class="container">
-    <div class="sidebar">
-      <img src="/assets/images/IMG_2659.jpeg" alt="Mahnoor Fatima Saad" class="profile-pic" />
-      <h2>Mahnoor Fatima Saad</h2>
-      <p class="urdu-name">ماہ نور فاطمہ سعد</p>
-      <p>Graduate Research Assistant</p>
-      <p>Kahlert School of Computing, University of Utah</p>
-      <p>mahnoor dot saad at utah dot edu</p>
-
-      <div class="sidebar-links">
-      <p><a href="https://scholar.google.com/citations?user=23st-NcAAAAJ&hl=en&oi=ao"><i class="fa-brands fa-google-scholar"></i></i> Google Scholar</a></p>
-      <p><a href="https://github.com/mahnoor-fatima-saad/"><i class="fab fa-github"></i> GitHub</a></p>
-      <p><a href="/assets/files/CV_academic_v2.pdf"><i class="fas fa-file-alt"></i> CV</a></p>
-      <p><a href="https://www.linkedin.com/in/mahnoorfatimasaad/"><i class="fab fa-linkedin"></i> LinkedIn</a></p>
+  <button class="theme-toggle" type="button" hidden>
+    <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20.5 14.6A9 9 0 0 1 9.4 3.5a9 9 0 1 0 11.1 11.1z"/></svg>
+  </button>
+    <header class="sidebar">
+      <img src="/assets/images/IMG_2659.jpeg" alt="Mahnoor Fatima Saad" class="profile-pic" width="900" height="1053" />
+      <div>
+        <h1>Mahnoor Fatima Saad</h1>
+        <p class="urdu-name" lang="ur" dir="rtl">ماہ نور فاطمہ سعد</p>
       </div>
-    </div>  
-    <div class="main">
+      <div class="role">
+        <p>Graduate Research Assistant</p>
+        <p>Kahlert School of Computing, University of Utah</p>
+        <p>mahnoor dot saad at utah dot edu</p>
+      </div>
+      <!-- Icons: Font Awesome Free 6.5.0, CC BY 4.0, https://fontawesome.com/license/free -->
+      <ul class="sidebar-links">
+        <li><a href="https://scholar.google.com/citations?user=23st-NcAAAAJ&hl=en&oi=ao"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path d="M390.9 298.5c0 0 0 .1 .1 .1c9.2 19.4 14.4 41.1 14.4 64C405.3 445.1 338.5 512 256 512s-149.3-66.9-149.3-149.3c0-22.9 5.2-44.6 14.4-64h0c1.7-3.6 3.6-7.2 5.6-10.7c4.4-7.6 9.4-14.7 15-21.3c27.4-32.6 68.5-53.3 114.4-53.3c33.6 0 64.6 11.1 89.6 29.9c9.1 6.9 17.4 14.7 24.8 23.5c5.6 6.6 10.6 13.8 15 21.3c2 3.4 3.8 7 5.5 10.5zm26.4-18.8c-30.1-58.4-91-98.4-161.3-98.4s-131.2 40-161.3 98.4L0 202.7 256 0 512 202.7l-94.7 77.1z"/></svg> Google Scholar</a></li>
+        <li><a href="https://github.com/mahnoor-fatima-saad/"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 496 512"><path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z"/></svg> GitHub</a></li>
+        <li><a href="/assets/files/mahnoor_CV.pdf"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512"><path d="M64 0C28.7 0 0 28.7 0 64V448c0 35.3 28.7 64 64 64H320c35.3 0 64-28.7 64-64V160H256c-17.7 0-32-14.3-32-32V0H64zM256 0V128H384L256 0zM112 256H272c8.8 0 16 7.2 16 16s-7.2 16-16 16H112c-8.8 0-16-7.2-16-16s7.2-16 16-16zm0 64H272c8.8 0 16 7.2 16 16s-7.2 16-16 16H112c-8.8 0-16-7.2-16-16s7.2-16 16-16zm0 64H272c8.8 0 16 7.2 16 16s-7.2 16-16 16H112c-8.8 0-16-7.2-16-16s7.2-16 16-16z"/></svg> CV</a></li>
+        <li><a href="https://www.linkedin.com/in/mahnoorfatimasaad/"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><path d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3zM135.4 416H69V202.2h66.5V416zm-33.2-243c-21.3 0-38.5-17.3-38.5-38.5S80.9 96 102.2 96c21.2 0 38.5 17.3 38.5 38.5 0 21.3-17.2 38.5-38.5 38.5zm282.1 243h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9V416z"/></svg> LinkedIn</a></li>
+      </ul>
+    </header>
+    <main class="main">
       <section class="welcome">
         <h2>About Me!</h2>
         <p>
-          I am a third-year PhD student at the <a href="https://www.cs.utah.edu/">Kahlert School of Computing</a> at the
+          I am a fourth-year PhD student at the <a href="https://www.cs.utah.edu/">Kahlert School of Computing</a> at the
           <a href="https://www.utah.edu/">University of Utah</a> working with Professor <a href="https://patwarilab.com/people.html">Neal Patwari</a>.
         </p>
         <p>
@@ -43,19 +49,18 @@
       <section class="news">
         <h2>News</h2>
         <ul>
-          <li><strong>Aug 2026 - </strong> Awarded N2Women Travel Grant to attend SIGCOMM 2026 in Denver, CO</li>
-          <li><strong>Apr 2026 - </strong> Awarded  <a href="https://www.cs.utah.edu/announcing-the-2026-kahlert-impact-prize-honorees/">Kahlert Impact Award</a> at the Kahlert School of Computing </li>
+          <li><span class="date">Aug 2026</span> <span>Awarded N2Women Travel Grant to attend SIGCOMM 2026 in Denver, CO</span></li>
+          <li><span class="date">Apr 2026</span> <span>Awarded  <a href="https://www.cs.utah.edu/announcing-the-2026-kahlert-impact-prize-honorees/">Kahlert Impact Award</a> at the Kahlert School of Computing</span></li>
 
-          <li><strong>Mar 2026 - </strong> CVPR 2026 Findings Paper on Realistic RIR Estimation</li>
+          <li><span class="date">Mar 2026</span> <span>CVPR 2026 Findings Paper on Realistic RIR Estimation</span></li>
 
-          <li><strong>Feb 2026 - </strong> Conducted in-class tutorials for CS6962 ASR and Bias</li>
+          <li><span class="date">Feb 2026</span> <span>Conducted in-class tutorials for CS6962 ASR and Bias</span></li>
           
-          <li><strong>Jan 2026 - </strong> Teaching Assistant for CS6962 Automatic Speech Recognition and Accent </li>
-          <li><strong>Jan 2026 - </strong>Teaching Assistant for CS6960 Multimodal LLM Agents </li>
+          <li><span class="date">Jan 2026</span> <span>Teaching Assistant for CS6962 Automatic Speech Recognition and Accent</span></li>
+          <li><span class="date">Jan 2026</span> <span>Teaching Assistant for CS6960 Multimodal LLM Agents</span></li>
 
-          <li><strong>June 2025 - </strong> ICCV 2025  Paper on Material Controlled RIR Generation</li>
-          
-          
+          <li><span class="date">June 2025</span> <span>ICCV 2025  Paper on Material Controlled RIR Generation</span></li>
+
         </ul>
       </section>
 
@@ -64,44 +69,47 @@
       <ul class="publication-list">
         <li class="publication-item">
           <div class="pub-figure">
-            <img src="/assets/images/MatRIR/intro_cvpr.png" alt="MatRIR" />
+            <img src="/assets/images/MatRIR/intro_cvpr.png" alt="MatRIR" width="576" height="538" loading="lazy" />
           </div>
           <div class="pub-details">
-            <div class="pub-title">Materialistic RIR: Material Conditioned Realistic RIR Generation</div>
-            <div class="pub-authors">Mahnoor Fatima Saad,   Sagnik Majumder,    Kristen Grauman,   Ziad Al-Halah   </div>
-            <div class="pub-venue"><em>IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) Findings, 2026</em></div>
-            <a href="/MatRIR.html" class="link-box" target="_blank">Project Page</a>
-            <a href="https://github.com/mahnoor-fatima-saad/MatRIR" class="link-box" target="_blank">Code</a>
-            <a href="https://github.com/mahnoor-fatima-saad/MatRIR" class="link-box" target="_blank">Data</a>
-            <a href="/assets/files/matrir_paper.pdf" class="link-box" target="_blank">PDF</a>
-            <a href="/assets/bibtex/matrir.txt" class="link-box" target="_blank">BibTeX</a>
-            <a href="https://arxiv.org/pdf/2604.21119" class="link-box" target="_blank">arXiv</a>
+            <h3 class="pub-title">Materialistic RIR: Material Conditioned Realistic RIR Generation</h3>
+            <p class="pub-authors"><strong>Mahnoor Fatima Saad</strong>, Sagnik Majumder, Kristen Grauman, Ziad Al-Halah</p>
+            <p class="pub-venue"><em>IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) Findings, 2026</em></p>
+            <div class="links">
+              <a href="/MatRIR.html" class="link-box" target="_blank">Project Page</a>
+              <a href="https://github.com/mahnoor-fatima-saad/MatRIR" class="link-box" target="_blank">Code</a>
+              <a href="https://github.com/mahnoor-fatima-saad/MatRIR" class="link-box" target="_blank">Data</a>
+              <a href="/assets/files/matrir_paper.pdf" class="link-box" target="_blank">PDF</a>
+              <a href="/assets/bibtex/matrir.txt" class="link-box" target="_blank">BibTeX</a>
+              <a href="https://arxiv.org/pdf/2604.21119" class="link-box" target="_blank">arXiv</a>
+            </div>
           </div>
         </li>
 
         <li class="publication-item">
           <div class="pub-figure">
-            <img src="/assets/images/M_CAPA/concept_diagram_MCAPA.png" alt="M-CAPA" />
+            <img src="/assets/images/M_CAPA/concept_diagram_MCAPA.png" alt="M-CAPA" width="431" height="400" loading="lazy" />
           </div>
           <div class="pub-details">
-            <div class="pub-title">How Would It Sound? Material-Controlled Multimodal Acoustic Profile Generation for Indoor Scenes</div>
-            <div class="pub-authors">Mahnoor Fatima Saad,   Ziad Al-Halah</div>
-            <div class="pub-venue"><em>International Conference on Computer Vision (ICCV), 2025</em></div>
-            <a href="/m-capa.html" class="link-box" target="_blank">Project Page</a>
-            <a href="https://github.com/mahnoor-fatima-saad/M-CAPA" class="link-box" target="_blank">Code</a>
-            <a href="https://github.com/mahnoor-fatima-saad/M-CAPA" class="link-box" target="_blank">Data</a>
-            <a href="/assets/files/M-CAPA.pdf" class="link-box" target="_blank">PDF</a>
-            <a href="/assets/bibtex/mcapa.txt" class="link-box" target="_blank">BibTeX</a>
-            <a href="https://arxiv.org/abs/2508.02905" class="link-box" target="_blank">arXiv</a>
+            <h3 class="pub-title">How Would It Sound? Material-Controlled Multimodal Acoustic Profile Generation for Indoor Scenes</h3>
+            <p class="pub-authors"><strong>Mahnoor Fatima Saad</strong>, Ziad Al-Halah</p>
+            <p class="pub-venue"><em>International Conference on Computer Vision (ICCV), 2025</em></p>
+            <div class="links">
+              <a href="/m-capa.html" class="link-box" target="_blank">Project Page</a>
+              <a href="https://github.com/mahnoor-fatima-saad/M-CAPA" class="link-box" target="_blank">Code</a>
+              <a href="https://github.com/mahnoor-fatima-saad/M-CAPA" class="link-box" target="_blank">Data</a>
+              <a href="/assets/files/M-CAPA.pdf" class="link-box" target="_blank">PDF</a>
+              <a href="/assets/bibtex/mcapa.txt" class="link-box" target="_blank">BibTeX</a>
+              <a href="https://arxiv.org/abs/2508.02905" class="link-box" target="_blank">arXiv</a>
+            </div>
           </div>
         </li>
         
         <!-- Repeat more publication items as needed -->
 
-        
       </ul>
     </section>
-    </div>
+    </main>
   </div>
 </body>
 </html>
